@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineFlow Creator Registretion</title>
+</head>
+<body>
+    <!--Header Section-->
+    <header>
+       <h1>CineFlow Account Registration</h1>
+       <p>Register as a new content creator</p>
+    </header>
+
+    <!--Promotional video-->
+    <main>
+        <section id="prom">
+          <h2>Welcome video</h2>
+          <video width="400" controls>
+            <source src="assets/short video.mp4">
+          </video>
+          Your browser does not support video.
+        </section>
+
+        <!--Audio section-->
+        <section>
+        <h2>Audio instructions</h2>
+        <audio controls>
+            <source src="assets/Chibike - Breakthrough (Lyrics) - BagOnly.mp3">
+             Your browser does not support audio.
+        </audio>       
+        </section>
+
+        <!--Registration Form-->
+        <section>
+            <h2>Creator Registration Form</h2>
+        <form action="Submit" method="POST">
+            <!--Full Name-->
+            <label for="Fullname">Full Name</label><br>
+            <input type="text" id="Full name" name="fullname" placeholder="Full name" required><br> <br>
+
+            <!--Email-->
+            <label for="email">Email</label><br>
+            <input type="text" id="Email" name="Email" placeholder="Enter your email address" required><br><br>
+
+            <!--Password-->
+            <label for="Password">Password</label><br>
+            <input type="text" id="password" name="Password" minlength="8" placeholder="Enter your password" required><br><br>
+
+            <!-- Date of birth-->
+             <label for="Date of birth">Date of Birth</label><br>
+             <input type="date" id="date" name="date" max="2008/12/31" required><br><br>
+
+            <!--Weekly uploads-->
+            <label for="Uploads"> expected Weekly uploads</label>
+            <input type="range" id="uploads" name="uploads" min="0" max="10"><br><br>
+
+          <!--Profile picture-->
+          <label for="profile picture">Profile Picture</label><br>
+          <input type="file" id="profile picture" name="Profile Picture" accept=".jpg, .png" required><br><br>
+
+          <!--Content Genre-->
+          <p>Select content genre</p>
+          <input type="checkbox" id="tech" name="genre" value="Tech">
+          <label for="Tech">Tech</label>
+
+          <input type="checkbox" id="lifestyle" name="genre" value="lifestyle">
+          <label for="lifestyle">Lifestyle</label>
+
+          <input type="checkbox" id="Gaming" name="genre" value="gaming">
+          <label for="gaming">Gaming</label><br><br>
+
+          <!--Submit-->
+          <button type="submit" style="margin-top: 20px; padding: 10px 25px; background: plum; color: black;
+          border: none; border-radius: 5px; cursor: pointer;">Submit Registration</button>
+          </form>
+       </section>
+    </main>
+    
+    <!--footer section-->
+    <footer>
+        <p>&copy; 2026 Cineflow Media</p>
+    </footer>
+</body>
+</html>
